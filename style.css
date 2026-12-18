@@ -3060,8 +3060,11 @@ section h2 span {
     }
 
     .graduation-gallery-grid img {
-        height: 320px;
-    }
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    object-position: center;
+}
 }
 
 
